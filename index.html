@@ -106,6 +106,20 @@
       <br />
       <p class="codedBy">coded by Natasha Moyane</p>
     </div>
-   
+    <script>
+      function getRecipe() {
+        let name = prompt("What is your name?");
+        let samples = prompt("What is your email address?");
+        let response = prompt("Would you like to recieve free recipes?");
+        if (response === "yes") {
+          alert("Hey! " + name + " .Looking forward to cooking with you 😋");
+        } else {
+          alert("Hey! " + name + " .Thank you for visiting my page👍");
+        }
+      }
+
+      let yourRecipes = document.querySelector(".yourRecipes");
+      yourRecipes.addEventListener("click", getRecipe);
+    </script>
 </body>
 </html>
